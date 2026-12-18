@@ -10,7 +10,7 @@ hola me llamo Renzo Rafael soy desarrollador junior  🔮.
 
 @@advanced programming student.@@
 + universitario 
-- ciclo 6
+- ciclo 8
 ! programador frontend code 
 # 📖 con una pasion para aprender 
 ```
